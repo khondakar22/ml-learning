@@ -99,8 +99,8 @@ Breast_Kernal_SVM.py              X_G_Boost.py          ← gradient boosting
 
 Customer segmentation on mall shopper data, solved two ways:
 
-- **K-Means** — `Clustering/K_Means_Clustering/`, with the elbow method to pick *k*
-- **Hierarchical** — `Clustering/Hierarchy_Clustering/`, with a dendrogram to justify the cut
+- **K-Means** — [`Mail_Customer_K_Means.py`](Clustering/K_Means_Clustering/Mail_Customer_K_Means.py), with the elbow method to pick *k*
+- **Hierarchical** — [`Mail_Customer_Hierarchical_Clustering.py`](Clustering/Hierarchy_Clustering/Mail_Customer_Hierarchical_Clustering.py), with a dendrogram to justify the cut
 
 ---
 
@@ -143,9 +143,8 @@ click-through — approached from both angles:
 restaurant reviews. Covers the full text pipeline: cleaning, stemming,
 stop-word removal, vectorisation, then classification.
 
-> **Heads-up:** the script fetches NLTK's stop-word corpus on first run, but the
-> download directory is currently hard-coded to a local absolute path. Change
-> that line to `nltk.download('stopwords')` before running it elsewhere.
+> On first run the script downloads NLTK's stop-word corpus to the standard
+> NLTK data directory; later runs detect it and skip the download.
 
 ---
 

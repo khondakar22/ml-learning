@@ -22,9 +22,11 @@ import ssl
 # Create an unverified SSL context
 ssl._create_default_https_context = ssl._create_unverified_context
 
-# Download the stopwords resource
-nltk.download('stopwords', download_dir='/Users/riyad/2025/Python_ML/.venv/nltk_data')
-nltk.data.path.append('/Users/riyad/2025/Python_ML/.venv/nltk_data')
+# Download the stopwords corpus to NLTK's default location, once, if missing
+try:
+    nltk.data.find('corpora/stopwords')
+except LookupError:
+    nltk.download('stopwords', quiet=True)
 
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
