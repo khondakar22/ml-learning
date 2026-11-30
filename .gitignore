@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Large image dataset (~237 MB, 10k JPEGs) — not tracked in git.
+# Download the Kaggle Dogs vs. Cats dataset and unpack it here instead.
+CNN/dataset/
